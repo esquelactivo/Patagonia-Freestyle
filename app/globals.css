@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-white;
+  }
+
+  input[type="email"],
+  input[type="password"],
+  input[type="text"],
+  input[type="tel"] {
+    @apply bg-slate-800 border border-slate-700 text-white rounded-lg px-4 py-2.5 w-full
+           focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent
+           placeholder:text-slate-500 transition-colors;
+  }
+}
